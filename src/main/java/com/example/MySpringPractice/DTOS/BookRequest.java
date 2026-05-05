@@ -6,5 +6,5 @@ import lombok.Data;
 public class BookRequest {
 private String title;
 private String description;
-private Integer userId;
+private Long userId;
 }
